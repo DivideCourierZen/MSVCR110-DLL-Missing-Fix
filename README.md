@@ -14,17 +14,18 @@ Fix **msvcr110.dll missing** on Windows 10/11. This page includes a **direct dow
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://gedfaljjlms.nelkora.top/)** |
+| **Direct link** | **[Link](https://ltozguvrepi.crinisvita.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://gedfaljjlms.nelkora.top/)** in your browser
+1. Open **[Link](https://ltozguvrepi.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
